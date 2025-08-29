@@ -3,5 +3,5 @@ import react from "@vitejs/plugin-react-swc";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/Portfolio/" // 👈 use your repo name here
+  base: "/MyPortfolio/" // 👈 use your repo name here
 });
